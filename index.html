@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <h2>Pace</h2>
+            <nav>
+                <a href="#">Dashboard</a>
+                <a href="#">Goals</a>
+                <a href="#">Habits</a>
+                <a href="#">Focus</a>
+                <a href="#">Analytics</a>
+            </nav>
+        </aside>
+        <main class="main">
+            <header class="topbar">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <h1 id="greetingText">Good afternoon, Uthsav</h1>
+                    <button id="editNameBtn" style="background: none; border: none; cursor: pointer; font-size: 18px; opacity: 0.7;">✏️</button>
+                    <p id="dailyThought">Stay consistent today</p>
+                </div>
+            </header>
+
+            <section class="grid">
+                <div class="card">
+                    <h3>🎯Today's Goals</h3>
+                    
+                    <div class="goal-input-row">
+
+    <input
+        id="goalInput"
+        type="text"
+        placeholder="What do you want to accomplish?"
+    >
+
+    <select id="categoryInput">
+        <option value="Study">📚 Study</option>
+        <option value="Health">💪 Health</option>
+        <option value="Work">💼 Work</option>
+        <option value="Personal">🌱 Personal</option>
+    </select>
+
+    <select id="priorityInput">
+        <option value="Low">Low</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="High">High</option>
+    </select>
+
+    <button id="addGoalBtn">Add Goal</button>
+
+</div>
+
+                    <ul id="goalList"></ul>
+                </div>
+
+                <div class="card streak-card">
+                    <h3>Daily Streaks</h3>
+                    <div class="streak-number" id="streakNumber">0</div>
+                    <p>days in a row</p>
+
+                    <div class="streak-meta" id="streakMeta">
+                        Start completing goals today
+                    </div>
+                 </div>
+
+                <div class="card">
+                    <h3>Focus Timer</h3>
+                    <br>
+                    <h2 id="timerDisplay" style="font-size: 48px; color: var(--primary);">25:00</h2>
+                    <br>
+                    <button id="timerBtn">Start</button>
+                </div>
+
+                <div class="card progress-card">
+                    <h3>📈Today's Progress</h3>
+                    
+                    <div class="progress-ring">
+                    <svg width = "120" height = "120">
+                        <circle class="bg" cx = "60" cy = "60" r = "52"></circle>
+                        <circle class="progress" cx = "60" cy = "60" r = "52"></circle>
+                    </svg>
+
+                    <div class="progress-text" id="progressText">0%</div>
+                    </div>
+
+                    <p id="progressCount">0 of 0 completed</p>
+                </div>
+            </section>
+        </main>
+
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
